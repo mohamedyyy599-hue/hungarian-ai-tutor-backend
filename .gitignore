@@ -1,0 +1,42 @@
+# Logs (including /tmp runtime & transcript logs)
+*.log
+/tmp/
+ollama.log
+tts.log
+stt.log
+
+# Audio artifacts & reference clips
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.flac
+ref_hu.*
+
+# Model caches & weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+.cache/
+huggingface/
+models/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
